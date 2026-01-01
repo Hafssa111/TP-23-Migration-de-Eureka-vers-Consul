@@ -81,9 +81,11 @@ Thumbs.db
 ehthumbs.db
 Desktop.ini
 
-# Consul data
+# Consul data and binary
 consul/data/
 consul/.consul*
+consul/consul.exe
+consul/*.exe
 
 # Logs
 logs/
